@@ -42,7 +42,7 @@ body{
     text-align: right;
 }
 
-/* Button container (if using flex) */
+/* Button container */
 .buttons{
     display: flex;
     flex-wrap: wrap;
